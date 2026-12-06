@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Om-Prakash0/dailyLearning/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Om-Prakash0/dailyLearning/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Om-Prakash0/dailyLearning/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Om-Prakash0/dailyLearning/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/Om-Prakash0/dailyLearning/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/Om-Prakash0/dailyLearning/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Om-Prakash0/dailyLearning/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -519,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Om-Prakash0/dailyLearning/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Om-Prakash0/dailyLearning/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Om-Prakash0/dailyLearning/tree/master/0724-find-pivot-index) |
 | [1991-find-the-middle-index-in-array](https://github.com/Om-Prakash0/dailyLearning/tree/master/1991-find-the-middle-index-in-array) |
