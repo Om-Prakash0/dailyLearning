@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Om-Prakash0/dailyLearning/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/Om-Prakash0/dailyLearning/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Om-Prakash0/dailyLearning/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/Om-Prakash0/dailyLearning/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Om-Prakash0/dailyLearning/tree/master/0371-sum-of-two-integers) |
 | [0445-add-two-numbers-ii](https://github.com/Om-Prakash0/dailyLearning/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Om-Prakash0/dailyLearning/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -588,4 +589,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Om-Prakash0/dailyLearning/tree/master/0686-repeated-string-match) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Om-Prakash0/dailyLearning/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
