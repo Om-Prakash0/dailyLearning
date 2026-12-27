@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/Om-Prakash0/dailyLearning/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Om-Prakash0/dailyLearning/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Om-Prakash0/dailyLearning/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Om-Prakash0/dailyLearning/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Om-Prakash0/dailyLearning/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Om-Prakash0/dailyLearning/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Om-Prakash0/dailyLearning/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Om-Prakash0/dailyLearning/tree/master/3894-traffic-signal-color) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Om-Prakash0/dailyLearning/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Two Pointers
 |  |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/Om-Prakash0/dailyLearning/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Om-Prakash0/dailyLearning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Om-Prakash0/dailyLearning/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/Om-Prakash0/dailyLearning/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/Om-Prakash0/dailyLearning/tree/master/4020-elevator-requests-i) |
 ## Dynamic Programming
 |  |
