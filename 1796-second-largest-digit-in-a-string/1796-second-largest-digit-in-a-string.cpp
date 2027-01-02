@@ -1,17 +1,26 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector<int>arr;
-       for (auto a : s) { 
-            if (a >= '0' && a <= '9') {
-                arr.push_back(a - '0');
+        unordered_map<int,int>mp;
+        for(auto a: s){
+            int k;
+            if(a>='0' && a<='9'){
+                k=a-'0';
+                mp[k]++;
             }
         }
-        sort(arr.begin(), arr.end());
-        arr.erase(unique(arr.begin(), arr.end()), arr.end());
-        if(arr.size()==1 || arr.size()==0){
-            return -1;
+        int count=0;
+        int ans=-1;
+        for(int i=9;i>=0;i--){
+            if(count<2){
+                if(mp[i]>=1){
+                    count++;
+                }
+                if(count==2){
+                    ans=i;
+                }
+            }
         }
-        return arr[arr.size()-2];
+        return ans;
     }
 };
